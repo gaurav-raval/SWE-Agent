@@ -72,7 +72,7 @@ An end-to-end platform designed to automatically detect, analyze, and resolve so
             Backend Orchestrator
 ```
 
-## 🚀 Live Demonstration
+<!-- ## 🚀 Live Demonstration
 
 | Component | URL |
 | :--- | :--- |
@@ -81,7 +81,7 @@ An end-to-end platform designed to automatically detect, analyze, and resolve so
 | **Dummy App (Frontend)** | [swe-agent.vercel.app](https://swe-agent.vercel.app/) |
 | **Dummy App (Backend)** | [swe-agent-pn7n.onrender.com](https://swe-agent-pn7n.onrender.com/) |
 
----
+--- -->
 
 ## 🧠 The Agent Heart: ReAct Loop
 
@@ -149,5 +149,5 @@ root
     docker-compose up --build
     ```
 
-3.  **Monitor**:
-    Visit the [Dashboard](http://localhost:3000) to watch the agent in real-time.
+<!-- 3.  **Monitor**:
+    Visit the [Dashboard](http://localhost:3000) to watch the agent in real-time. -->
